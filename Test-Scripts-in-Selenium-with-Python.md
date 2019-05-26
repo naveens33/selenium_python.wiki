@@ -12,9 +12,19 @@ If you have installed Selenium Python in PyCharm , you can start scripting like 
 
 > Refer the .py files in [different_browser](https://github.com/naveens33/selenium_python/tree/master/different_browser) folder for basic understanding 
 
-### Thing to discuss on this session:
+## Thing to discuss on this session:
 
-Difference b/w driver.close() and driver.quit()
+### How do I launch the browser using WebDriver?
+
+The following syntax can be used to launch Browser:
+
+`driver=webdriver.Chrome(executable_path='URL')`
+
+`driver=webdriver.Firefox(executable_path='URL')`
+
+`driver=webdriver.Ie(executable_path='URL')`
+
+### Difference b/w driver.close() and driver.quit()
 
 * driver.close()
 
