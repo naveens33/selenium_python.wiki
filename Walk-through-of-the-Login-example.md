@@ -43,3 +43,11 @@ On the web element the operation can be performed with the help of methods like 
 Python’s assert statement is a debugging aid that tests a condition. If the condition is true, it does nothing and the program just continues to execute. But if the assert condition evaluates to false, it raises an AssertionError exception with an optional error message.
 
 `assert "Zero - Account Summary"==driver.title`
+
+## Thing to discuss on this session:
+
+### Difference between webdriver.get() and webdriver.navigate()
+
+* navigate().to() navigates to the page by changing the URL like doing forward/backward navigation.
+
+* get() refreshes the page to changing the URL.
