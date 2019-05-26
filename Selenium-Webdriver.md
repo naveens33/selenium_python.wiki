@@ -1,0 +1,1 @@
+If you have installed Selenium Python bindings, you can start using it from Python like this.
