@@ -14,9 +14,11 @@ The driver.get() method will navigate to a page given by the URL. WebDriver will
 
 `driver.get("http://zero.webappsecurity.com/")`
 
-WebDriver offers a number of ways to find elements using one of the find_element_by_* methods. For example, the button  element can be located by its id attribute using find_element_by_id method. Detailed explanation of finding elements is available in the [Locator Strategy page](nolink.n). find_element_by_* method find the element in the page and return the web element. 
+WebDriver offers a number of ways to find elements using one of the find_element_by_* methods. Detailed explanation of finding elements is available in the [Locator Strategy page](nolink.n). find_element_by_* method find the element in the page and return the web element. 
 
 `signin=driver.find_element_by_id("signin_button")`
+
+On the web element the operation can be performed with the help of methods like click(), send_keys() etc. 
 
 `signin.click()`
 
@@ -26,6 +28,6 @@ WebDriver offers a number of ways to find elements using one of the find_element
 
 `driver.find_element_by_name("submit").click()`
 
-`assert "Zero - Account Summary"==driver.title`
+Python’s assert statement is a debugging aid that tests a condition. If the condition is true, it does nothing and the program just continues to execute. But if the assert condition evaluates to false, it raises an AssertionError exception with an optional error message.
 
-`driver.quit()`
+`assert "Zero - Account Summary"==driver.title`
