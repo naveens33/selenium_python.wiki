@@ -27,7 +27,17 @@ XPath is defined as XML path. It is a syntax or language for finding any element
 
 * //*[@attributename='value']
 
-(*) - any element which has this attribute 
+  (*) - any element which match this condition
 
 `//*[@id='tf_fromAccountId']`
+
+## Contains()
+
+Contains() is a method used in XPath expression. It is used when the value of any attribute changes dynamically and it partially compare the value
+
+* //elementname[contains(@attribute,'value')] 
+  <input id='tf_account_12343843578457549545897354789123' />
+
+`//input[contains(@id,'tf_account_')]`
+
 
