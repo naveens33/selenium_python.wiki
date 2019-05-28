@@ -81,7 +81,7 @@ In or expression, two conditions are used, whether 1st condition OR 2nd conditio
 
 In and expression, two conditions are used, both conditions should be true to find the element. It fails to find element if any one condition is false.
 
-`//a[text()='Savings' or contains(@href,'accountId=3')]`
+`//a[text()='Savings' and contains(@href,'accountId=3')]`
 
 ## Q&A
 
