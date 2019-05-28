@@ -31,7 +31,7 @@ XPath is defined as XML path. It is a syntax or language for finding any element
 
 `//*[@id='tf_fromAccountId']`
 
-## Contains()
+## contains()
 
 Contains() is a method used in XPath expression. It is used when the value of any attribute changes dynamically and it partially compare the value
 
@@ -41,4 +41,15 @@ Contains() is a method used in XPath expression. It is used when the value of an
 
 `//input[contains(@id,'tf_account_')]`
 
+## starts-with()
+
+This method checks the starting text of an attribute. It is very handy to use when the attribute value changes dynamically but also you can use this method for non-changing attribute values.
+
+`//input[starts-with(@id,'tf_account_')]`
+
+## Q&A
+
+### Why Xpath “ends-with” does not work ?
+
+The ends-with function is part of xpath 2.0 but browsers generally only support xpath 1.0.
 
