@@ -43,13 +43,59 @@ Contains() is a method used in XPath expression. It is used when the value of an
 
 ## starts-with()
 
+* //elementname[starts-with(@attribute,'value')] 
+
 This method checks the starting text of an attribute. It is very handy to use when the attribute value changes dynamically but also you can use this method for non-changing attribute values.
 
 `//input[starts-with(@id,'tf_account_')]`
+
+## Text()
+
+We can find an element with its exact text.
+
+* //elementname[text()='value')]
+
+* //elementname[contains(text(),'value')]
+
+`//a[starts-with(text(),'My')]`
+
+`//a[text()="Savings"]`
+
+## Child
+
+Selects children elements of the current node
+
+* //parent[]/child[]/child[]/child[]
+
+`//a[@id='sp_get_payee_details']/i`
+
+## Locate an Element inside Array of Elements
+
+`(//a[text()='Savings'])[2]`
+
+## or & and:
+
+In or expression, two conditions are used, whether 1st condition OR 2nd condition should be true. It is also applicable if any one condition is true or maybe both. Means any one condition should be true to find the element.
+
+`//a[text()='Savings' or contains(@href,'accountId=3')]`
+
+In and expression, two conditions are used, both conditions should be true to find the element. It fails to find element if any one condition is false.
+
+`//a[text()='Savings' or contains(@href,'accountId=3')]`
 
 ## Q&A
 
 ### Why Xpath “ends-with” does not work ?
 
 The ends-with function is part of xpath 2.0 but browsers generally only support xpath 1.0.
+
+### What is the error in below statement 
+
+`//a[text()='Savings' OR contains(@href,'accountId=3')]`
+
+“or” is case-sensitive, we should not use capital “OR”. So, above statement wont work 
+
+similarly “and” also case-sensitive
+
+ 
 
