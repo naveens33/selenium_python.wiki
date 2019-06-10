@@ -44,3 +44,31 @@ elementToBeClickable, presenceOfElementLocated etc.
 `finally:`
 
     `driver.close()`
+
+This waits up to 10 seconds before throwing a TimeoutException unless it finds the element to return within 10 seconds. WebDriverWait by default calls the ExpectedCondition every 500 milliseconds until it returns successfully. A successful return is for ExpectedCondition type is Boolean return true or not null return value for all other ExpectedCondition types.
+
+### Expected Conditions
+
+The expected_conditions module contains a set of predefined conditions to use with WebDriverWait.
+
+`from selenium.webdriver.support import expected_conditions as EC`
+
+Listed below are some of the methods.
+
+* title_is
+* title_contains
+* presence_of_element_located
+* visibility_of_element_located
+* visibility_of
+* presence_of_all_elements_located
+* text_to_be_present_in_element
+* text_to_be_present_in_element_value
+* frame_to_be_available_and_switch_to_it
+* invisibility_of_element_located
+* element_to_be_clickable
+* staleness_of
+* element_to_be_selected
+* element_located_to_be_selected
+* element_selection_state_to_be
+* element_located_selection_state_to_be
+* alert_is_present
