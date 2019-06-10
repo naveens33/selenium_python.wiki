@@ -29,23 +29,23 @@ elementToBeClickable, presenceOfElementLocated etc.
 
 `try:`
 
-    `driver.maximize_window()`
+     driver.maximize_window()
 
-    `driver.get("http://zero.webappsecurity.com/index.html")`
+     driver.get("http://zero.webappsecurity.com/index.html")
 
-    `wait=WebDriverWait(driver,10)`
+     wait=WebDriverWait(driver,10)
 
-    `signin =wait.until(EC.visibility_of_element_located((By.ID,"signin_button")))`
+     signin =wait.until(EC.visibility_of_element_located((By.ID,"signin_button")))
 
-    `signin.click()`
+     signin.click()
 
 `except Exception as err:`
 
-    `print("Error: "+str(err))`
+     print("Error: "+str(err))
 
 `finally:`
 
-    `driver.close()`
+     driver.close()
 
 This waits up to 10 seconds before throwing a TimeoutException unless it finds the element to return within 10 seconds. WebDriverWait by default calls the ExpectedCondition every 500 milliseconds until it returns successfully. A successful return is for ExpectedCondition type is Boolean return true or not null return value for all other ExpectedCondition types.
 
