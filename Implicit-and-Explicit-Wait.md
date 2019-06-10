@@ -75,6 +75,8 @@ Listed below are some of the methods.
 * element_located_selection_state_to_be
 * alert_is_present
 
+> Refer [purchase_foreign_currency.py](https://github.com/naveens33/selenium_python/blob/master/examples/purchase_foreign_currency.py)
+
 ## Q&A
 
 ## Difference between Implicit Wait Vs Explicit Wait
