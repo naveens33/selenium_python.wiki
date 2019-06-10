@@ -16,19 +16,31 @@ Unlike implicit waits, the explicit waits are applied to each and every webEleme
 elementToBeClickable, presenceOfElementLocated etc.
 
 `from selenium import webdriver`
+
 `from selenium.webdriver.common.by import By`
+
 `from selenium.webdriver.support.ui import WebDriverWait`
+
 `from selenium.webdriver.support import expected_conditions as EC`
+
 `driver = webdriver.Chrome()`
+
 `try:`
+
     `driver.maximize_window()`
+
     `driver.get("http://zero.webappsecurity.com/index.html")`
+
     `wait=WebDriverWait(driver,10)`
+
     `signin =wait.until(EC.visibility_of_element_located((By.ID,"signin_button")))`
+
     `signin.click()`
 
 `except Exception as err:`
+
     `print("Error: "+str(err))`
 
 `finally:`
+
     `driver.close()`
