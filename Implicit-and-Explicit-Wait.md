@@ -74,3 +74,18 @@ Listed below are some of the methods.
 * element_selection_state_to_be
 * element_located_selection_state_to_be
 * alert_is_present
+
+## Q&A
+
+## Difference between Implicit Wait Vs Explicit Wait
+
+Implicit Wait
+
+* Implicit Wait time is applied to all the elements in the script
+* In Implicit Wait, we need not specify "ExpectedConditions" on the element to be located
+* It is recommended to use when the elements are located with the time frame specified in implicit wait
+
+Explicit Wait
+* Explicit Wait time is applied only to those elements which are intended by us
+* In Explicit Wait, we need to specify "ExpectedConditions" on the element to be located
+* It is recommended to use when the elements are taking long time to load and also for verifying the property of the element like(visibility_of_element_located, element_to_be_clickable,element_to_be_selected)
