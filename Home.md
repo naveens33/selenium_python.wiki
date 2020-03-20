@@ -10,3 +10,7 @@ Welcome to the selenium_python wiki!
 8. [XPath](https://github.com/naveens33/selenium_python/wiki/8.-XPath)
 9. [CSS Selector](https://github.com/naveens33/selenium_python/wiki/9.-CSS-Selector)
 10. [Link Text and Partial Link Text](https://github.com/naveens33/selenium_python/wiki/10.-Link-Text-and-Partial-Link-Text)
+11. [Implicit and Explicit Wait](https://github.com/naveens33/selenium_python/wiki/11.-Implicit-and-Explicit-Wait)
+12. [unittest framework](https://github.com/naveens33/selenium_python/wiki/12.-unittest-framework)
+13. [Test Fixtures](https://github.com/naveens33/selenium_python/wiki/13.-Test-Fixtures)
+14. [unittest Assert Methods](https://github.com/naveens33/selenium_python/wiki/14.-unittest--Assert-Methods)
