@@ -1,4 +1,4 @@
-## Types of Alert box
+## Types of Alert/Pop up boxes
 
 1. Windows-based alert pop-up
 2. Web-based alert pop-up
