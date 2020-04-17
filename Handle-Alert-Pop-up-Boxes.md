@@ -19,6 +19,8 @@ Web-based alert pop-up is triggered by the web page. Below are the types of Web-
 
 ### How to automate Web-based alert pop-up.
 
+![Switch the focus from the parent page to the Alert box](/images/alertbox.gif)
+
 Whenever an Alert/pop-up box appears on the web page. The control remains with the parent web page only. So the first you need to switch the focus from the parent page to the Alert/pop-up box. You can switch the focus of the parent page to Alert box through the following code snippet.
 
 ``` alert = driver.switch_to.alert```
