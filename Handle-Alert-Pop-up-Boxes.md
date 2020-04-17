@@ -11,7 +11,7 @@ Examples of Windows-based alert pop-up are,
 * Save window
 
 ### Web-based alert pop-up
-Web-based alert pop-up are triggered by the webpage. Below are the types of Web-based alert pop-up.
+Web-based alert pop-up is triggered by the web page. Below are the types of Web-based alert pop-up.
 
 * Simple Alert
 * Confirmation Alert
