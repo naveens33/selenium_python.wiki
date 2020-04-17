@@ -4,7 +4,8 @@
 2. Web-based alert pop-up
 
 ### Windows-based alert pop-up
-Windows-based alert pop-up is cannot be automated with Selenium. We can automate those alert boxes with Thrid part tools like AutoIt and Sikuli
+Windows-based alert pop-up is cannot be automated with Selenium. We can automate those alert boxes with Thrid part tools like AutoIt and Sikuli.
+
 Examples of Windows-based alert pop-up are,
 * Open window
 * Save window
