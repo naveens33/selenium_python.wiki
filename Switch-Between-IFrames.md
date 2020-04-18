@@ -4,7 +4,9 @@ An IFrame (Inline Frame) is an HTML document embedded inside another HTML docume
 ### How to switch between IFrames.
 If a web page contains multiple IFrames, then we will need to switch between them. You can switch through the following code snippet.
 
-```driver.switch_to.frame(frame_reference)```
+```
+driver.switch_to.frame(frame_reference)
+```
 
 ### What is Frame Reference
 
