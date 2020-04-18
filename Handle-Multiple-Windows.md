@@ -1,7 +1,7 @@
 ## Tab and Window
 A tab is more or less same as a window. A window can contain several tabs and all session data and cookies are shared across all tabs and open window. In Selenium both tab and window are treated in the same way.
 
-How to automate Multiple Windows.
+### How to automate Multiple Windows.
 
 As like alert box, for windows also you need to switch the focus from the parent window to the another window. You can switch the focus of the parent page to another window through the following code snippet.
 
