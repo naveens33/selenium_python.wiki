@@ -14,5 +14,6 @@ pytest -m <markername>
 
 ### What is PytestUnknownMarkWarning?
 Custom Markers should be registered before executing it. PytestUnknownMarkWarning will emmited on use of unknown markers.
-For info. refer,
+
+refer,
 [https://docs.pytest.org/en/latest/warnings.html](https://docs.pytest.org/en/latest/warnings.html)
