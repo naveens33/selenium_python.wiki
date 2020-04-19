@@ -17,22 +17,20 @@ Help:
                        (f)ailed, (E)error, (s)skipped, (x)failed, (X)passed
                        (w)pytest-warnings (p)passed, (P)passed with output,
                        (a)all except pP.
-
- -l, --showlocals      Show local variables in tracebacks
 ```
 
 ### Shorter tracebacks, python tracebacks
 
-pytest --showlocals # show local variables in tracebacks
-pytest -l           # show local variables (shortcut)
-
-pytest --tb=auto    # (default) 'long' tracebacks for the first and last
-                     # entry, but 'short' style for the other entries
-pytest --tb=long    # exhaustive, informative traceback formatting
-pytest --tb=short   # shorter traceback format
-pytest --tb=line    # only one line per failure
-pytest --tb=native  # Python standard library formatting
-pytest --tb=no      # no traceback at all
+```
+ --showlocals      Show local variables in tracebacks
+ -l                Show local variables (shortcut)
+ --tb=auto         (default) 'long' tracebacks for the first and last entry, but 'short' style for the other entries
+ --tb=long         Exhaustive, informative traceback formatting
+ --tb=short        Shorter traceback format
+ --tb=line         Only one line per failure
+ --tb=native       Python standard library formatting
+ --tb=no           No traceback at all
+```
 ### Run a single test: specify file.py::ClassName, like so
 
     py.test -q -s test_file.py::ClassName
