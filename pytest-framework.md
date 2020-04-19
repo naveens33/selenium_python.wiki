@@ -1,13 +1,25 @@
 ### Introduction
 
-Pytest is a Python library for testing Python applications.
+Pytest is a Python library for testing Python applications. It can be used for all types and levels of software testing
 
 ### Conventions for Python test discovery
 
-Files -_ test_*.py or *_test.py_ files
+Files - test\_*.py or *\_test.py files
 
-Functions or Method - _test_ prefixed test functions or methods outside of class
+Functions or Method - test\_ prefixed test functions or methods outside of class
 
-Class - _Test _prefixed test classes
+Class - Test\_ prefixed test classes
+
+### Simple example 
+Create a .py (sample.py) file with below code
+
+```
+def test_01():
+     assert 5==6
+```
+Execute the code by providing below command in terminal
+```
+pytest sample.py
+```
 
 
