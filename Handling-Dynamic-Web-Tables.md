@@ -4,7 +4,7 @@ Dynamic web tables will have dynamic data i.e. Number of rows and columns are no
 
 Follow the below image,
 
-
+![Dynamic Web Element](https://github.com/naveens33/selenium_python/blob/master/images/dynamic_webelement.gif)
 
 
 
