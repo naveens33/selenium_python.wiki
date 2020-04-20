@@ -16,5 +16,28 @@ Follow the below example,
 ### 1. name it in test function parameter:
 
 ```
+import pytest
+
+@pytest.fixture
+def initialize():
+    print("initialize")
+
+def test_01(initialize):
+    print("test_01")
+```
+
+### 2. usefixtures decorator
 
 ```
+import pytest
+
+@pytest.fixture
+def initialize():
+    print("initialize")
+
+@pytest.mark.usefixtures("initialize")
+def test_01():
+    print("test_01")
+```
+
+### 3. autouse
