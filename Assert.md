@@ -5,7 +5,7 @@ def test_01():
     assert 2 == 5
 ```
 
-### Expected Exceptions
+### Assert a Expected Exceptions
 You can assert exception using below snippet,
 
 ```
