@@ -85,5 +85,5 @@ def initialize(request):
 
 In the above example, that fixture is invoked multiple times as many parameter we have provide. I.e. initialize fixture runs for thrice and the data from the parameter can be received/get using ```request.param```
 
-### 3. Autouse
+### 3. autouse
 Please go through the ```Ways to apply fixture to the test function``` section
