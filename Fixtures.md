@@ -4,6 +4,8 @@ Fixtures are the functions to run before test function. Also, it helps to feed d
 To make a function as a fixture, you need to mark that function below with the marker
 ```
 @pytest.fixture
+def initialize():
+    print("initialize")
 ```
 ## Ways to apply fixture to the test function
 
