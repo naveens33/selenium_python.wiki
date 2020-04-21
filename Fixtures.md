@@ -87,3 +87,21 @@ In the above example, that fixture is invoked multiple times as many parameter w
 
 ### 3. autouse
 Please go through the ```Ways to apply fixture to the test function``` section
+
+## Return from fixture 
+
+Fixtures helps to feed data to the test function and act as dependencies with the help of return statement 
+
+For example,
+
+```
+import pytest
+
+@pytest.fixture
+def input_value():
+    age = 56
+    return age
+
+def test_01(input_value):
+    assert input_value >= 18
+```
