@@ -67,3 +67,23 @@ scope defines how often the fixture gets called. Following are options for scope
 * class      - Run once per class 
 * module     - Run once per module
 * session    - Run once per session
+
+### 2. params
+an optional list of parameters which will cause multiple invocations of the fixture function and all of the tests using it. The current parameter is available in ```request.param```.
+
+```
+import pytest
+
+@pytest.fixture( params=[
+    ("username1","password1"),
+    ("username2","password2"),
+    ("username3","password3")
+] )
+def initialize(request):
+    print(request.param[0],request.param[1])
+```
+
+In the above example, that fixture is invoked multiple times as many parameter we have provide. I.e. initialize fixture runs for thrice and the data from the parameter can be received/get using ```request.param```
+
+### 3. Autouse
+Please go through the ```Ways to apply fixture to the test function``` section
