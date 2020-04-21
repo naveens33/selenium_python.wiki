@@ -105,3 +105,13 @@ def input_value():
 def test_01(input_value):
     assert input_value >= 18
 ```
+
+## Add cleanup/teardown code to the fixture
+Cleanups or teardown to the fixtures can be achived in below ways,
+
+### 1. Using yeild 
+By using a yield statement instead of return, all the code after the yield statement serves as the teardown,
+
+```
+
+```
