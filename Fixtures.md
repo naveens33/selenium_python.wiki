@@ -58,10 +58,12 @@ def test_01():
     print("test_01")
 ```
 
+## Parameters of fixture decorator
 
+### 1. scope 
+scope defines how often the fixture gets called. Following are options for scope,
 
-
-
-
-
-
+* function - Run once per test function
+* class - Run once per class 
+* module - Run once per module
+* session - Run once per session
