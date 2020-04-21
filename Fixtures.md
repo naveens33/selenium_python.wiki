@@ -90,7 +90,7 @@ Please go through the ```Ways to apply fixture to the test function``` section
 
 ## Return from fixture 
 
-Fixtures helps to feed data to the test function and act as dependencies with the help of return statement 
+Fixtures can feed data to the test function and act as dependencies with the help of return statement 
 
 For example,
 
