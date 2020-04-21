@@ -43,6 +43,21 @@ def test_01():
 ### 3. autouse
 autouse is the optional parameter to the fixture decorator. The default value is False, such that the fixture cannot be applied to the test function. If you provide True then it will automatically apply to the test function.
 
+Note: autouse will apply to the test function as per the scope of the fixture. The default scope of fixture is "function". Please go through the parameter section of fixture decorator to learn more about the scope.
+
+```
+import pytest
+
+@pytest.fixture(autouse=True)
+def initialize():
+    print("initialize")
+
+def test_01():
+    print("test_01")
+```
+
+
+
 
 
 
