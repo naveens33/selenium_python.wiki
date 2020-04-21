@@ -41,3 +41,10 @@ def test_01():
 ```
 
 ### 3. autouse
+autouse is the optional parameter to the fixture decorator. The default value is False, such that the fixture cannot be applied to the test function. If you provide True then it will automatically apply to the test function.
+
+
+
+
+
+
